@@ -1,0 +1,1 @@
+this page describes the WebSocket interface to communicate with the audio player via a WebSocket.
