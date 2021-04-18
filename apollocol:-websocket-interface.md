@@ -1,6 +1,7 @@
 this page describes the WebSocket interface to communicate with the audio player via a WebSocket.
 
 connect to: `ws://localhost:8080/ws`
+
 since only strings can be sent via WebSocket, we will have to send our data (JSON objects) stringified.
 
 # Data
