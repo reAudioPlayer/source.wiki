@@ -1,0 +1,1 @@
+this page describes the HTTP interface to communicate with the audio player via HTTP requests.
